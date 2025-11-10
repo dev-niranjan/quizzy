@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Light mode - Neubrutalism colors */
+    --background: 0 0% 98%;
+    --foreground: 0 0% 5%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+    --primary: 47 100% 50%;
+    --primary-foreground: 0 0% 5%;
+    --secondary: 280 100% 70%;
+    --secondary-foreground: 0 0% 5%;
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 340 100% 65%;
+    --accent-foreground: 0 0% 5%;
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 5%;
+    --input: 0 0% 5%;
+    --ring: 0 0% 5%;
+    --radius: 0rem;
+  }
+
+  .dark {
+    /* Dark mode - Neubrutalism colors (default) - Colorful */
+    --background: 0 0% 90%;
+    --foreground: 0 0% 5%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+    --primary: 280 100% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 165 100% 45%;
+    --secondary-foreground: 0 0% 5%;
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 30%;
+    --accent: 45 100% 55%;
+    --accent-foreground: 0 0% 5%;
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 5%;
+    --input: 0 0% 100%;
+    --ring: 0 0% 5%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: "Onest", ui-sans-serif, system-ui, -apple-system, Segoe UI,
+      Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji",
+      "Segoe UI Symbol";
+  }
+}
+
+/* Neubrutalism utility classes */
+@layer components {
+  .neubrutalism-border {
+    border: 3px solid hsl(var(--border));
+  }
+
+  .neubrutalism-shadow {
+    box-shadow: 4px 4px 0px hsl(var(--border));
+  }
+
+  .neubrutalism-shadow-sm {
+    box-shadow: 2px 2px 0px hsl(var(--border));
+  }
+
+  .neubrutalism-shadow-lg {
+    box-shadow: 6px 6px 0px hsl(var(--border));
+  }
+}
+
+/* Focus indicators for accessibility */
+@layer base {
+  button:focus-visible,
+  a:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 3px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+}
